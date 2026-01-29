@@ -1,0 +1,53 @@
+:root {
+  /* Core Colors - HSL for easy manipulation */
+  --hue-primary: 260;  /* Deep Purple/Violet */
+  --hue-secondary: 320; /* Vibrant Pink/Magenta */
+  --hue-accent: 180;    /* Cyan/Teal */
+
+  /* Semantic Colors */
+  --color-primary: hsl(var(--hue-primary), 80%, 65%);
+  --color-secondary: hsl(var(--hue-secondary), 90%, 60%);
+  --color-accent: hsl(var(--hue-accent), 80%, 55%);
+  
+  --color-bg-dark: hsl(240, 20%, 8%);
+  --color-bg-card: hsl(240, 15%, 12%);
+  --color-text-main: hsl(0, 0%, 98%);
+  --color-text-muted: hsl(240, 10%, 70%);
+
+  /* Gradients */
+  --gradient-main: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  --gradient-dark: linear-gradient(to bottom, var(--color-bg-dark), #000);
+  --gradient-glass: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.01));
+
+  /* Typography */
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Effects */
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px rgba(var(--hue-primary), 0.5);
+  
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 32px;
+  
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-main);
+  font-family: var(--font-main);
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
