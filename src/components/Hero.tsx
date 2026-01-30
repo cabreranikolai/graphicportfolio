@@ -12,20 +12,38 @@ export default function Hero() {
                         Graphic designer specializing in Social Media Design, Branding, and Marketing Materials using Photoshop and Canva.
                     </p>
 
-                    <a
-                        href="#work"
-                        className="inline-flex items-center gap-3 px-8 py-4 bg-gray-900 text-white font-medium rounded-full hover:bg-gray-800 transition-all hover:shadow-xl hover:scale-105 group"
-                    >
-                        View Selected Works
-                        <svg
-                            className="w-5 h-5 transition-transform group-hover:translate-x-1"
-                            fill="none"
-                            viewBox="0 0 24 24"
-                            stroke="currentColor"
+                    <div className="flex flex-wrap gap-4">
+                        <a
+                            href="#work"
+                            className="inline-flex items-center gap-3 px-8 py-4 bg-gray-900 text-white font-medium rounded-full hover:bg-gray-800 transition-all hover:shadow-xl hover:scale-105 group"
                         >
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                        </svg>
-                    </a>
+                            View Selected Works
+                            <svg
+                                className="w-5 h-5 transition-transform group-hover:translate-x-1"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                            >
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                        <a
+                            href="https://cabreranikolai-portfolio.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-3 px-8 py-4 bg-white text-gray-900 border-2 border-gray-100 font-medium rounded-full hover:border-primary-300 transition-all hover:shadow-lg hover:scale-105"
+                        >
+                            Web Dev Portfolio
+                            <svg
+                                className="w-5 h-5"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                            >
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </div>
 

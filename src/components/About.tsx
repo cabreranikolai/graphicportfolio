@@ -25,17 +25,18 @@ export default function About() {
                             About the Designer
                         </h2>
 
-                        <div className="space-y-6 text-lg text-gray-600 leading-relaxed">
-                            <p>
-                                I'm a graphic designer who believes that effective design is at the intersection of creativity and strategy. I focus on helping brands tell their stories through impactful social media and marketing assets.
-                            </p>
-                            <p>
-                                My work centers on Social Media Design, Branding, and Marketing Materials. I thrive on the challenge of creating visual content that not only looks great but also achieves specific goals, whether it's increasing engagement on Instagram or building a cohesive brand identity from the ground up.
-                            </p>
-                            <p>
-                                With a deep specialization in Photoshop and Canva, I bridge the gap between high-end professional editing and agile, modern design workflows. I approach every project with a goal-oriented mindset, ensuring every pixel serves a purpose.
-                            </p>
-                        </div>
+                        <p>
+                            I'm a graphic designer and web developer who believes that effective design is at the intersection of creativity and strategy. I focus on helping brands tell their stories through impactful social media and marketing assets.
+                        </p>
+                        <p>
+                            My work centers on Social Media Design, Branding, and Marketing Materials. I thrive on the challenge of creating visual content that not only looks great but also achieves specific goals, whether it's increasing engagement on Instagram or building a cohesive brand identity from the ground up.
+                        </p>
+                        <p>
+                            With a background in web development (view my <a href="https://cabreranikolai-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">web dev portfolio here</a>), I bring a unique technical perspective to my design work, ensuring that assets are optimized for digital platforms and modern workflows.
+                        </p>
+                        <p>
+                            Using Photoshop and Canva, I bridge the gap between high-end professional editing and agile, modern design workflows. I approach every project with a goal-oriented mindset, ensuring every pixel serves a purpose.
+                        </p>
 
                         {/* Skills */}
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8">
