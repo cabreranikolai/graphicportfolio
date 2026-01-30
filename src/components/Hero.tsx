@@ -47,11 +47,7 @@ export default function Hero() {
                 </div>
             </div>
 
-            {/* Scroll Indicator */}
-            <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 animate-bounce">
-                <span className="text-xs font-medium text-gray-500 uppercase tracking-wider">Scroll</span>
-                <div className="w-px h-16 bg-gradient-to-b from-gray-400 to-transparent"></div>
-            </div>
+
         </section>
     )
 }
