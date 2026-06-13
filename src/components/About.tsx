@@ -1,21 +1,58 @@
+import { useState } from 'react'
+
 export default function About() {
+    const extensions = ['jpg', 'png', 'webp', 'jpeg', 'gif', 'JPG', 'PNG', 'WEBP', 'JPEG', 'GIF']
+    const [extIndex, setExtIndex] = useState(0)
+    const [hasError, setHasError] = useState(false)
+    const [isLoading, setIsLoading] = useState(true)
+
+    const currentSrc = `/images/designer-photo.${extensions[extIndex]}`
+
+    const handleLoad = () => {
+        setIsLoading(false)
+    }
+
+    const handleError = () => {
+        if (extIndex < extensions.length - 1) {
+            setExtIndex(prev => prev + 1)
+        } else {
+            setHasError(true)
+            setIsLoading(false)
+        }
+    }
+
     return (
         <section id="about" className="py-32 bg-white">
             <div className="max-w-7xl mx-auto px-6 lg:px-12">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
                     {/* Designer Photo */}
                     <div className="order-2 lg:order-1">
-                        <div className="relative aspect-[3/4] bg-gradient-to-br from-gray-200 to-gray-300 rounded-2xl overflow-hidden">
-                            <div className="absolute inset-0 flex items-center justify-center">
-                                <div className="text-center p-8">
-                                    <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-white/80 flex items-center justify-center">
-                                        <svg className="w-12 h-12 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                                        </svg>
+                        <div className="relative aspect-[3/4] bg-gradient-to-br from-gray-200 to-gray-300 rounded-2xl overflow-hidden shadow-lg group">
+                            {/* Fallback Graphic */}
+                            {hasError || isLoading ? (
+                                <div className="absolute inset-0 flex items-center justify-center bg-gray-50 border border-gray-100 rounded-2xl">
+                                    <div className="text-center p-8">
+                                        <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 group-hover:text-primary-500 transition-colors">
+                                            <svg className="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                                            </svg>
+                                        </div>
+                                        <p className="text-sm font-semibold text-gray-800 mb-1">Nikolai Cabrera</p>
+                                        <p className="text-xs text-gray-400 font-mono">/images/designer-photo.[jpg/png/webp]</p>
                                     </div>
-                                    <p className="text-sm font-medium text-gray-500">designer-photo</p>
                                 </div>
-                            </div>
+                            ) : null}
+
+                            {/* Actual Designer Image */}
+                            {!hasError && (
+                                <img
+                                    src={currentSrc}
+                                    alt="Nikolai Cabrera"
+                                    className={`w-full h-full object-cover transition-all duration-500 group-hover:scale-105 ${isLoading ? 'opacity-0' : 'opacity-100'}`}
+                                    onLoad={handleLoad}
+                                    onError={handleError}
+                                />
+                            )}
                         </div>
                     </div>
 

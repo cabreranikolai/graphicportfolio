@@ -1,18 +1,10 @@
-import { useState } from 'react'
 import Hero from './components/Hero'
 import Works from './components/Works'
 import About from './components/About'
 import Contact from './components/Contact'
 import Navigation from './components/Navigation'
-import UnderConstruction from './components/UnderConstruction'
 
 function App() {
-  const [showUnderConstruction, setShowUnderConstruction] = useState(true)
-
-  if (showUnderConstruction) {
-    return <UnderConstruction onEnter={() => setShowUnderConstruction(false)} />
-  }
-
   return (
     <div className="min-h-screen">
       <Navigation />
@@ -28,3 +20,4 @@ function App() {
 }
 
 export default App
+
